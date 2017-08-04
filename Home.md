@@ -1,1 +1,1 @@
-Welcome to the qml-monitor wiki!
+Qt入门教程
