@@ -5,4 +5,4 @@
 
 右边两个分别是网速监控和磁盘监控，界面是模仿软媒魔方  
 把学习的过程写成这个教程，这个教程会分段更新，从安装，界面，逻辑处理
-
+学习QML的文档是参考[这里](https://cwc1987.gitbooks.io/qmlbook-in-chinese/content/quick_starter/README.html)
